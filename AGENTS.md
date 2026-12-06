@@ -20,7 +20,7 @@
   flow. `UuidError.detail` is diagnostics only.
 - Keep the RFC 9562 Appendix A vectors green. They are the contract for
   version, variant and text layout.
-- Run `NIMONY=$HOME/Development/projects/nimony-src/bin/nimony ./ci/check.sh`
+- Run `./ci/check.sh`
   after any change.
 - Keep `README.md`, `docs/design.md` and `docs/roadmap.md` in sync with
   the API and limits.

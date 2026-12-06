@@ -123,7 +123,7 @@ token, CSRF token or password-reset token. Those stay opaque random bytes in
 
 ```sh
 cd glyph
-NIMONY=$HOME/Development/projects/nimony-src/bin/nimony ./ci/check.sh
+./ci/check.sh
 ```
 
 The suite covers RFC 9562 Appendix A vectors, v4 version/variant masking, the
