@@ -5,5 +5,9 @@ author        = "nim-nation"
 description   = "RFC 9562 UUIDs for Nimony: v4, v7 and a strict canonical text form"
 license       = "MIT"
 srcDir        = "src"
+compiler      = "nimony"
 
 requires "nim >= 0.6.5"
+
+task check, "static checks", "sh ci/check.sh"
+task test, "test suite", "sh run-tests.sh"
